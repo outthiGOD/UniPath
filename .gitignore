@@ -1,0 +1,70 @@
+# ───────────────────────────────
+# UniPath .gitignore
+# ───────────────────────────────
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Виртуальные окружения
+.venv/
+venv/
+ENV/
+env/
+
+# Тестирование и покрытие
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Node.js (если появится фронтенд)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Файлы конфигурации с секретами
+.env
+.env.local
+*.key
+config.local.*
+
+# Служебные данные приложения
+*.log
+logs/
+uploads/
+media/
+instance/
+db.sqlite3
